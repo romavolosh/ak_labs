@@ -1,0 +1,100 @@
+    1  uname -a
+    2  date
+    3  whoami
+    4  sudo apt-get update
+    5  cat /etc/apt/sources.list
+    6  cat /etc/apt/sources.list.d/ubuntu.sources
+    7  sudo apt-get install -y vim
+    8  cd ~
+    9  cd Downloads
+   10  man ls
+   11  ls -la
+   12  dpkg -i hello.deb
+   13  sudo dpkg -i hello.deb
+   14  cd /
+   15  sudo -i
+   16  echo hi all
+   17  echo "$PWD hi all here!"
+   18  cd ~
+   19  touch hi.sh
+   20  echo $PATH
+   21  vi hi.sh
+   22  ./hi.sh
+   23  chmod a+x hi.sh
+   24  chmod 777 hi.sh
+   25  ./hi.sh
+   26  ./hi.sh Ukraine
+   27  mkdir -p scripts
+   28  cp hi.sh scripts/
+   29  cp scripts Documents
+   30  cp -r scripts Documents
+   31  cd scripts
+   32  mv hi.sh ..
+   33  cd ..
+   34  rm scripts
+   35  rm -r scripts
+   36  cd /bin
+   37  ls -l
+   38  cd ../..
+   39  cd ~
+   40  tar -czvf scripts.tar.gz -C Documents scripts
+   41  cat hi.sh
+   42  cat /var/log/apt/history.log
+   43  tail -n 20 /var/log/apt/history.log
+   44  less /var/log/apt/history.log
+   45  cd /
+   46  find . -name dhcp 2>/dev/null
+   47  find . -name '*dhcp*' 2>/dev/null
+   48  find . -name '*dhcp*' 2>/dev/null | grep -i --color=never dhcp
+   49  find . -name '*dhcp*' 2>/dev/null | grep -i --color=never etc
+   50  ping -c 4 google.com
+   51  ping google.com > "$HOME/ping.log" 2>&1 &
+   52  date >> "$HOME/ping.log"
+   53  sudo ping google.com > /tmp/ping-root.log 2>&1 &
+   54  vlc >/tmp/vlc.log 2>&1 &
+   55  ls -l
+   56  cd /bin
+   57  ls
+   58  echo $PATH
+   59  set
+   60  whoami
+   61  cd /etc
+   62  ls
+   63  cd ..
+   64  cd lib
+   65  ls
+   66  dmesg
+   67  sudo dmesg
+   68  ls /dev
+   69  sudo dmesg -c
+   70  sudo dmesg
+   71  df -h
+   72  cd /home
+   73  ls -l
+   74  lsmod
+   75  cd /proc
+   76  cat cpuinfo
+   77  echo 1 > /proc/sys/net/ipv4/ip_forward
+   78  echo 1 > /proc/sys/net/ipv4/ip_forward
+   79  sudo -i
+   80  cd ~
+   81  echo vika > 1.txt
+   82  cat 1.txt
+   83  echo vasya > 2.txt
+   84  cat 2.txt
+   85  diff 1.txt 2.txt
+   86  history
+   87  lspci
+   88  clear
+   89  date
+   90  whoami
+   91  history > history.txt
+   92  ping -c 12 google.com >/tmp/ping-fg.log 2>&1 &
+   93  fg
+   94  ps aux | grep ping
+   95  kill 5555
+   96  ps aux | grep ping
+   97  kill 5557
+   98  sudo kill -9 5557
+   99  sudo killall vlc
+  100  ps aux | grep -E 'ping|vlc' | grep -v grep
