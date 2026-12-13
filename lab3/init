@@ -1,0 +1,15 @@
+#!/bin/busybox sh
+export PATH=/bin:/sbin
+export TZ=EET-2
+/bin/busybox --install -s /bin
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+mkdir -p /dev
+mount -t devtmpfs devtmpfs /dev
+export HOME=/root
+export PS1='root@qemu:\w\$ '
+echo
+echo "Linux guest is up"
+date
+uname -a
+exec /bin/sh
